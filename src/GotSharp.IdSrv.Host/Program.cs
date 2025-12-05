@@ -3,7 +3,7 @@ using Duende.IdentityServer.EntityFramework.Mappers;
 using Duende.IdentityServer.Models;
 using GotSharp.IdSrv.Host;
 using IdentityExpress.Identity;
-using IdentityModel;
+using Duende.IdentityModel;
 using Microsoft.EntityFrameworkCore;
 using Serilog;
 

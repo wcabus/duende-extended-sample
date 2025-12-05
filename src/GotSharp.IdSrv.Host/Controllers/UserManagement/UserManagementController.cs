@@ -8,7 +8,7 @@ using GotSharp.IdSrv.Host.Events;
 using GotSharp.IdSrv.Host.Internal;
 using GotSharp.IdSrv.Host.Services;
 using IdentityExpress.Identity;
-using IdentityModel;
+using Duende.IdentityModel;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;

@@ -1,5 +1,5 @@
 ﻿using IdentityExpress.Identity;
-using IdentityModel;
+using Duende.IdentityModel;
 using System.Security.Claims;
 
 namespace GotSharp.IdSrv.Host.Internal;

@@ -8,7 +8,7 @@ using Duende.IdentityServer.Events;
 using Duende.IdentityServer.Services;
 using GotSharp.IdSrv.Host.Configuration;
 using IdentityExpress.Identity;
-using IdentityModel;
+using Duende.IdentityModel;
 using Microsoft.AspNetCore.Authentication;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Identity;

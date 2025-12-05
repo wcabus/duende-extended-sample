@@ -2,8 +2,8 @@
 using Duende.IdentityServer.ResponseHandling;
 using Duende.IdentityServer.Services;
 using Duende.IdentityServer.Validation;
-using IdentityModel;
-using Microsoft.AspNetCore.Authentication;
+using Duende.IdentityModel;
+using Duende.IdentityServer;
 
 namespace GotSharp.IdSrv.Host.Internal;
 
@@ -11,7 +11,7 @@ internal class ExtendedAuthorizeInteractionResponseGenerator : AuthorizeInteract
 {
     public ExtendedAuthorizeInteractionResponseGenerator(
         IdentityServerOptions options,
-        ISystemClock clock,
+        IClock clock,
         ILogger<AuthorizeInteractionResponseGenerator> logger,
         IConsentService consent,
         IProfileService profile
